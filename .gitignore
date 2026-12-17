@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.swc/
+.taro-home/
+.pai/
+.trae/
+legacy/
+Microsoft/
+promo-video/
+project.private.config.json
+*.mp4
+*.log
+.DS_Store
