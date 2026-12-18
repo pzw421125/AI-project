@@ -1,0 +1,245 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 24rpx 32rpx calc(320rpx + env(safe-area-inset-bottom));
+  background: $color-bg-page;
+  box-sizing: border-box;
+}
+
+.hero {
+  padding: 30rpx 32rpx;
+  border-radius: 32rpx;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  box-shadow: 0 12rpx 32rpx rgba(47, 107, 255, 0.24);
+}
+
+.heroTitle {
+  display: block;
+  font-size: 40rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+}
+
+.heroSub {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.heroMeta {
+  display: flex;
+  align-items: center;
+  margin-top: 18rpx;
+}
+
+.heroMetaText {
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.heroDot {
+  margin: 0 12rpx;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.loading {
+  padding: 120rpx 0;
+  text-align: center;
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.emptyWrap {
+  margin-top: 40rpx;
+}
+
+.quickGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.quickBtn {
+  width: 48.5%;
+  height: 88rpx;
+  margin-bottom: 16rpx;
+  border-radius: $radius-button;
+  background: $color-primary-bg;
+  border: 2rpx solid rgba(47, 107, 255, 0.24);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:active {
+    opacity: 0.8;
+  }
+}
+
+.quickMark {
+  width: 48rpx;
+  height: 48rpx;
+  margin-right: 12rpx;
+  border-radius: 14rpx;
+  background: $color-primary;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quickMarkText {
+  font-size: 22rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-white;
+}
+
+.quickBtnWide {
+  width: 100%;
+}
+
+.quickBtnText {
+  font-size: 28rpx;
+  font-weight: $font-weight-medium;
+  color: $color-primary;
+}
+
+.list {
+  margin-top: 24rpx;
+}
+
+.card {
+  margin-bottom: 20rpx;
+  padding: 26rpx;
+  border-radius: $radius-lg;
+  background: $color-bg-card;
+  box-shadow: $shadow-card;
+
+  &:active {
+    opacity: 0.85;
+  }
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tag {
+  height: 44rpx;
+  padding: 0 18rpx;
+  border-radius: $radius-round;
+  background: $color-primary-bg;
+  display: flex;
+  align-items: center;
+}
+
+.tagText {
+  font-size: 22rpx;
+  font-weight: $font-weight-medium;
+  color: $color-primary;
+}
+
+.status {
+  font-size: 22rpx;
+  font-weight: $font-weight-medium;
+}
+
+.statusActive {
+  color: $color-success;
+}
+
+.statusDone {
+  color: $color-text-tertiary;
+}
+
+.players {
+  display: block;
+  margin-top: 14rpx;
+  font-size: 30rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.scoreRow {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 14rpx;
+}
+
+.scoreChip {
+  display: flex;
+  align-items: center;
+  margin: 6rpx 16rpx 6rpx 0;
+  padding: 6rpx 16rpx;
+  border-radius: $radius-round;
+  background: $color-bg-page;
+}
+
+.scoreName {
+  font-size: 22rpx;
+  color: $color-text-secondary;
+}
+
+.scoreValue {
+  margin-left: 8rpx;
+  font-size: 24rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-secondary;
+}
+
+.positive {
+  color: $color-success;
+}
+
+.negative {
+  color: $color-error;
+}
+
+.cardBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16rpx;
+  padding-top: 16rpx;
+  border-top: 1rpx solid $color-divider;
+}
+
+.meta {
+  font-size: 22rpx;
+  color: $color-text-tertiary;
+}
+
+.leader {
+  font-size: 22rpx;
+  font-weight: $font-weight-medium;
+  color: $color-primary;
+}
+
+.fab {
+  position: fixed;
+  left: 50%;
+  bottom: calc(150rpx + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  min-width: 420rpx;
+  height: 92rpx;
+  padding: 0 48rpx;
+  border-radius: $radius-round;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  box-shadow: 0 12rpx 28rpx rgba(47, 107, 255, 0.32);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 90;
+
+  &:active {
+    opacity: 0.88;
+  }
+}
+
+.fabText {
+  font-size: 30rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-white;
+}

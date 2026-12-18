@@ -1,0 +1,159 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 24rpx 32rpx calc(60rpx + env(safe-area-inset-bottom));
+  background: $color-bg-page;
+  box-sizing: border-box;
+}
+
+.tipCard {
+  margin-bottom: 24rpx;
+  padding: 28rpx;
+  background: $color-primary-bg;
+  border-radius: $radius-lg;
+}
+
+.tipTitle {
+  display: block;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-primary;
+}
+
+.tipText {
+  display: block;
+  margin-top: 12rpx;
+  font-size: $font-size-sm;
+  line-height: $line-height-loose;
+  color: $color-text-secondary;
+}
+
+.tipCount {
+  display: block;
+  margin-top: 12rpx;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-primary;
+}
+
+.toolbar {
+  margin-bottom: 24rpx;
+}
+
+.addBtn {
+  height: 88rpx;
+  border-radius: $radius-button;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  @include flex-center;
+
+  &:active {
+    opacity: 0.85;
+  }
+}
+
+.addBtnDisabled {
+  background: $color-muted-bg;
+
+  &:active {
+    opacity: 1;
+  }
+}
+
+.addBtnText {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-white;
+}
+
+.exportBtn {
+  height: 72rpx;
+  margin-top: 16rpx;
+  border-radius: $radius-button;
+  border: 2rpx solid $color-primary;
+  @include flex-center;
+
+  &:active {
+    opacity: 0.8;
+  }
+}
+
+.exportBtnText {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-primary;
+}
+
+.loading {
+  padding: 120rpx 0;
+  text-align: center;
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.photoCard {
+  width: 48.5%;
+  margin-bottom: 20rpx;
+  padding: 12rpx;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+  box-sizing: border-box;
+}
+
+.photo {
+  width: 100%;
+  height: 280rpx;
+  border-radius: $radius-md;
+  background: $color-muted-bg;
+}
+
+.photoBar {
+  margin-top: 10rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.photoTime {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.photoActions {
+  display: flex;
+  align-items: center;
+}
+
+.photoAction {
+  height: 52rpx;
+  padding: 0 18rpx;
+  margin-left: 8rpx;
+  border-radius: $radius-round;
+  background: $color-primary-bg;
+  @include flex-center;
+
+  &:active {
+    opacity: 0.8;
+  }
+}
+
+.photoActionDanger {
+  background: $color-error-bg;
+}
+
+.photoActionText {
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  color: $color-primary;
+}
+
+.photoActionTextDanger {
+  color: $color-error;
+}

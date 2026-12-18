@@ -1,0 +1,188 @@
+@use '@/styles/variables.scss' as *;
+
+.card {
+  display: flex;
+  align-items: flex-start;
+  padding: 28rpx;
+  margin-bottom: 20rpx;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+  transition: all $transition-base;
+
+  &:active {
+    transform: scale(0.995);
+    box-shadow: $shadow-card-hover;
+  }
+}
+
+.checkbox {
+  width: 44rpx;
+  height: 44rpx;
+  margin-top: 4rpx;
+  border-radius: $radius-round;
+  border: 2rpx solid $color-border;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: $color-bg-card;
+  transition: all $transition-base;
+}
+
+.checkboxDone {
+  background: $color-primary;
+  border-color: $color-primary;
+}
+
+.checkMark {
+  font-size: 26rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  line-height: 1;
+}
+
+.body {
+  flex: 1;
+  min-width: 0;
+  margin-left: 20rpx;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  line-height: $line-height-normal;
+  margin-right: 10rpx;
+  @include text-ellipsis;
+  max-width: 100%;
+}
+
+.titleDone {
+  color: $color-text-tertiary;
+  text-decoration: line-through;
+}
+
+.pinTag {
+  padding: 2rpx 10rpx;
+  margin-right: 8rpx;
+  border-radius: $radius-xs;
+  background: $color-warning-bg;
+  font-size: 20rpx;
+  color: $color-warning;
+  flex-shrink: 0;
+}
+
+.statusTag {
+  padding: 2rpx 10rpx;
+  border-radius: $radius-xs;
+  font-size: 20rpx;
+  flex-shrink: 0;
+}
+
+.active {
+  background: $color-primary-bg;
+  color: $color-primary;
+}
+
+.done {
+  background: $color-success-bg;
+  color: $color-success;
+}
+
+.archived {
+  background: $color-muted-bg;
+  color: $color-muted;
+}
+
+.expired {
+  background: #fff1e6;
+  color: #f56c1b;
+}
+
+.remind {
+  display: inline-block;
+  margin-top: 12rpx;
+  padding: 4rpx 14rpx;
+  border-radius: $radius-xs;
+  background: $color-bg-page;
+  font-size: 20rpx;
+  color: $color-text-secondary;
+}
+
+.remindExpired {
+  background: #fff1e6;
+  color: #f56c1b;
+}
+
+.summary {
+  display: block;
+  margin-top: 12rpx;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: $line-height-normal;
+  @include text-ellipsis-multi(2);
+}
+
+.tagRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 14rpx;
+}
+
+.tag {
+  padding: 2rpx 12rpx;
+  margin-right: 10rpx;
+  margin-bottom: 4rpx;
+  border-radius: $radius-round;
+  font-size: 20rpx;
+}
+
+.blue {
+  background: $color-primary-bg;
+  color: $color-primary;
+}
+
+.orange {
+  background: $color-warning-bg;
+  color: $color-warning;
+}
+
+.green {
+  background: $color-success-bg;
+  color: $color-success;
+}
+
+.purple {
+  background: $color-purple-bg;
+  color: $color-purple;
+}
+
+.moreTag {
+  font-size: 20rpx;
+  color: $color-text-tertiary;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16rpx;
+}
+
+.time {
+  font-size: 20rpx;
+  color: $color-text-tertiary;
+}
+
+.more {
+  font-size: 20rpx;
+  color: $color-text-tertiary;
+}

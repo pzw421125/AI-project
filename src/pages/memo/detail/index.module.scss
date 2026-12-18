@@ -1,0 +1,271 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 24rpx 32rpx calc(180rpx + env(safe-area-inset-bottom));
+  background: $color-bg-page;
+  box-sizing: border-box;
+}
+
+.loading {
+  padding: 120rpx 0;
+  text-align: center;
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.headCard {
+  padding: 30rpx;
+  background: $color-bg-card;
+  border-radius: $radius-xl;
+  box-shadow: $shadow-card;
+}
+
+.titleRow {
+  display: flex;
+  align-items: flex-start;
+}
+
+.checkbox {
+  width: 48rpx;
+  height: 48rpx;
+  margin-top: 6rpx;
+  border-radius: $radius-round;
+  border: 2rpx solid $color-border;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: $color-bg-card;
+}
+
+.checkboxDone {
+  background: $color-primary;
+  border-color: $color-primary;
+}
+
+.checkMark {
+  font-size: 28rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  line-height: 1;
+}
+
+.title {
+  flex: 1;
+  margin-left: 18rpx;
+  font-size: 42rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+  line-height: $line-height-tight;
+  word-break: break-all;
+}
+
+.titleDone {
+  color: $color-text-tertiary;
+  text-decoration: line-through;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 20rpx;
+}
+
+.statusTag {
+  padding: 4rpx 14rpx;
+  margin-right: 10rpx;
+  margin-bottom: 6rpx;
+  border-radius: $radius-xs;
+  font-size: 20rpx;
+}
+
+.active {
+  background: $color-primary-bg;
+  color: $color-primary;
+}
+
+.done {
+  background: $color-success-bg;
+  color: $color-success;
+}
+
+.archived {
+  background: $color-muted-bg;
+  color: $color-muted;
+}
+
+.expired {
+  background: #fff1e6;
+  color: #f56c1b;
+}
+
+.remind {
+  display: inline-block;
+  margin-top: 14rpx;
+  padding: 6rpx 16rpx;
+  border-radius: $radius-xs;
+  background: $color-primary-bg;
+  font-size: 22rpx;
+  color: $color-primary;
+}
+
+.pinTag {
+  padding: 4rpx 14rpx;
+  margin-right: 10rpx;
+  margin-bottom: 6rpx;
+  border-radius: $radius-xs;
+  background: $color-warning-bg;
+  font-size: 20rpx;
+  color: $color-warning;
+}
+
+.tag {
+  padding: 4rpx 14rpx;
+  margin-right: 10rpx;
+  margin-bottom: 6rpx;
+  border-radius: $radius-round;
+  font-size: 20rpx;
+}
+
+.blue {
+  background: $color-primary-bg;
+  color: $color-primary;
+}
+
+.orange {
+  background: $color-warning-bg;
+  color: $color-warning;
+}
+
+.green {
+  background: $color-success-bg;
+  color: $color-success;
+}
+
+.purple {
+  background: $color-purple-bg;
+  color: $color-purple;
+}
+
+.time {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 20rpx;
+  color: $color-text-tertiary;
+}
+
+.contentCard {
+  margin-top: 24rpx;
+  padding: 28rpx;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+}
+
+.sectionTitle {
+  display: block;
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.content {
+  display: block;
+  margin-top: 16rpx;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  line-height: $line-height-loose;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.actionCard {
+  margin-top: 24rpx;
+  padding: 0 24rpx;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+}
+
+.actionRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100rpx;
+  border-bottom: 1rpx solid $color-divider;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &:active {
+    opacity: 0.7;
+  }
+}
+
+.actionLabel {
+  font-size: $font-size-sm;
+  color: $color-text-primary;
+}
+
+.actionValue {
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  padding: 18rpx 32rpx calc(18rpx + env(safe-area-inset-bottom));
+  background: $color-bg-card;
+  box-shadow: 0 -4rpx 20rpx rgba(17, 24, 39, 0.06);
+}
+
+.deleteBtn {
+  width: 180rpx;
+  height: 88rpx;
+  margin-right: 20rpx;
+  border-radius: $radius-button;
+  border: 2rpx solid $color-error;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:active {
+    opacity: 0.8;
+  }
+}
+
+.deleteText {
+  font-size: $font-size-md;
+  color: $color-error;
+}
+
+.editBtn {
+  flex: 1;
+  height: 88rpx;
+  border-radius: $radius-button;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8rpx 20rpx rgba(47, 107, 255, 0.24);
+
+  &:active {
+    opacity: 0.9;
+    transform: scale(0.98);
+  }
+}
+
+.editText {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-white;
+}

@@ -1,0 +1,75 @@
+@use '@/styles/variables.scss' as *;
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 96rpx 48rpx;
+}
+
+.art {
+  position: relative;
+  width: 160rpx;
+  height: 160rpx;
+  border-radius: $radius-round;
+  background: $color-primary-bg;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.artInner {
+  width: 84rpx;
+  height: 64rpx;
+  border-radius: $radius-md;
+  background: $color-bg-card;
+  box-shadow: 0 2rpx 8rpx rgba(47, 107, 255, 0.12);
+}
+
+.artLine {
+  position: absolute;
+  width: 44rpx;
+  height: 8rpx;
+  border-radius: $radius-round;
+  background: $color-primary;
+  opacity: 0.55;
+}
+
+.title {
+  margin-top: 32rpx;
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-secondary;
+}
+
+.desc {
+  margin-top: 12rpx;
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+  text-align: center;
+  line-height: $line-height-normal;
+}
+
+.action {
+  margin-top: 40rpx;
+  height: $button-height-md;
+  padding: 0 48rpx;
+  border-radius: $radius-button;
+  background: $color-primary;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all $transition-base;
+
+  &:active {
+    opacity: 0.9;
+    transform: scale(0.98);
+  }
+}
+
+.actionText {
+  font-size: $font-size-md;
+  font-weight: $font-weight-medium;
+  color: $color-text-white;
+  white-space: nowrap;
+}

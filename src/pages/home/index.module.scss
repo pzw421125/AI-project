@@ -1,0 +1,321 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding-bottom: calc(200rpx + env(safe-area-inset-bottom));
+  background: $color-bg-page;
+  box-sizing: border-box;
+}
+
+.header {
+  padding: 28rpx 32rpx 34rpx;
+  background: linear-gradient(150deg, $color-primary 0%, $color-primary-light 100%);
+  border-radius: 0 0 32rpx 32rpx;
+}
+
+.headerTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.appName {
+  display: block;
+  font-size: 48rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  letter-spacing: 2rpx;
+}
+
+.slogan {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.dateBadge {
+  height: 56rpx;
+  padding: 0 20rpx;
+  border-radius: $radius-round;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+}
+
+.dateText {
+  font-size: 22rpx;
+  color: $color-text-white;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+}
+
+.viewBtn {
+  height: 60rpx;
+  margin-left: 12rpx;
+  padding: 0 24rpx;
+  border-radius: $radius-round;
+  background: #ffffff;
+  box-shadow: 0 6rpx 16rpx rgba(17, 44, 102, 0.18);
+  display: flex;
+  align-items: center;
+
+  &:active {
+    opacity: 0.85;
+  }
+}
+
+.viewBtnText {
+  font-size: 26rpx;
+  color: $color-primary;
+  font-weight: $font-weight-semibold;
+}
+
+.calendarIcon {
+  position: relative;
+  width: 24rpx;
+  height: 24rpx;
+  margin-right: 8rpx;
+  border: 2rpx solid $color-primary;
+  border-radius: 4rpx;
+  box-sizing: border-box;
+}
+
+.calendarIconBar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 5rpx;
+  height: 3rpx;
+  background: $color-primary;
+}
+
+.listIcon {
+  width: 24rpx;
+  margin-right: 8rpx;
+}
+
+.listIconLine {
+  height: 3rpx;
+  margin-bottom: 5rpx;
+  border-radius: 2rpx;
+  background: $color-primary;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.dayBar {
+  display: flex;
+  align-items: center;
+  margin: 24rpx 32rpx 0;
+}
+
+.dayTitle {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.dayFestival {
+  margin-left: 12rpx;
+  padding: 4rpx 14rpx;
+  border-radius: $radius-round;
+  background: #fff1e6;
+  font-size: 20rpx;
+  color: #f56c1b;
+}
+
+.dayCount {
+  margin-left: 14rpx;
+  font-size: 22rpx;
+  color: $color-text-tertiary;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  height: 84rpx;
+  margin-top: 26rpx;
+  padding: 0 24rpx;
+  border-radius: $radius-button;
+  background: $color-bg-card;
+  box-shadow: 0 8rpx 24rpx rgba(20, 50, 120, 0.12);
+}
+
+.searchMark {
+  width: 44rpx;
+  height: 44rpx;
+  border-radius: $radius-round;
+  background: $color-primary-bg;
+  color: $color-primary;
+  font-size: 20rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.searchInput {
+  flex: 1;
+  margin-left: 16rpx;
+  font-size: $font-size-sm;
+  color: $color-text-primary;
+}
+
+.searchClear {
+  padding: 0 8rpx;
+  font-size: 32rpx;
+  color: $color-text-tertiary;
+}
+
+.summaryRow {
+  display: flex;
+  align-items: center;
+  margin-top: 18rpx;
+}
+
+.summaryText {
+  font-size: 22rpx;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.summaryDot {
+  margin: 0 10rpx;
+  font-size: 22rpx;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.filterCard {
+  display: flex;
+  align-items: center;
+  margin: -18rpx 32rpx 0;
+  padding: 8rpx;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+  position: relative;
+  z-index: 1;
+}
+
+.filterItem {
+  flex: 1;
+  height: 72rpx;
+  border-radius: $radius-md;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all $transition-base;
+}
+
+.filterItemActive {
+  background: $color-primary-bg;
+}
+
+.filterText {
+  font-size: 22rpx;
+  color: $color-text-secondary;
+}
+
+.filterTextActive {
+  color: $color-primary;
+  font-weight: $font-weight-semibold;
+}
+
+.filterCount {
+  margin-top: 2rpx;
+  font-size: 18rpx;
+  color: $color-text-tertiary;
+}
+
+.filterCountActive {
+  color: $color-primary;
+}
+
+.tagScroll {
+  margin-top: 20rpx;
+  width: 100%;
+  white-space: nowrap;
+}
+
+.tagRow {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 32rpx;
+}
+
+.tagChip {
+  height: 56rpx;
+  padding: 0 22rpx;
+  margin-right: 12rpx;
+  border-radius: $radius-button;
+  background: $color-bg-card;
+  border: 2rpx solid $color-border;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  &:active {
+    opacity: 0.8;
+  }
+}
+
+.tagChipActive {
+  background: $color-primary;
+  border-color: $color-primary;
+}
+
+.tagChipText {
+  font-size: 22rpx;
+  color: $color-text-secondary;
+  white-space: nowrap;
+}
+
+.tagChipTextActive {
+  color: $color-text-white;
+  font-weight: $font-weight-medium;
+}
+
+.list {
+  padding: 24rpx 32rpx 0;
+}
+
+.loading {
+  padding: 100rpx 0;
+  text-align: center;
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.fab {
+  position: fixed;
+  right: 32rpx;
+  bottom: calc(170rpx + env(safe-area-inset-bottom));
+  width: 104rpx;
+  height: 104rpx;
+  border-radius: $radius-round;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  box-shadow: 0 12rpx 28rpx rgba(47, 107, 255, 0.36);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 20;
+
+  &:active {
+    transform: scale(0.94);
+  }
+}
+
+.fabText {
+  font-size: 52rpx;
+  font-weight: $font-weight-medium;
+  color: $color-text-white;
+  line-height: 1;
+  margin-top: -4rpx;
+}

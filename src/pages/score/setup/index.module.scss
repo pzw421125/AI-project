@@ -1,0 +1,336 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 24rpx 32rpx calc(60rpx + env(safe-area-inset-bottom));
+  background: $color-bg-page;
+  box-sizing: border-box;
+}
+
+.card {
+  margin-bottom: 24rpx;
+  padding: 28rpx;
+  border-radius: $radius-lg;
+  background: $color-bg-card;
+  box-shadow: $shadow-card;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cardTitle {
+  display: block;
+  font-size: 30rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.playerCount {
+  font-size: 22rpx;
+  color: $color-text-tertiary;
+}
+
+.optionList {
+  margin-top: 18rpx;
+}
+
+.lockedRow {
+  display: flex;
+  align-items: center;
+}
+
+.optionRow {
+  display: flex;
+  align-items: center;
+  padding: 20rpx;
+  margin-bottom: 14rpx;
+  border-radius: $radius-lg;
+  border: 2rpx solid $color-border;
+  background: $color-bg-page;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  &:active {
+    opacity: 0.85;
+  }
+}
+
+.optionRowActive {
+  border-color: $color-primary;
+  background: $color-primary-bg;
+}
+
+.optionMark {
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 20rpx;
+  background: $color-bg-card;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.optionMarkText {
+  font-size: 30rpx;
+  font-weight: $font-weight-bold;
+  color: $color-primary;
+}
+
+.optionInfo {
+  flex: 1;
+  min-width: 0;
+  margin-left: 18rpx;
+}
+
+.optionLabel {
+  display: block;
+  font-size: 30rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.optionDesc {
+  display: block;
+  margin-top: 4rpx;
+  font-size: 21rpx;
+  line-height: $line-height-normal;
+  color: $color-text-tertiary;
+}
+
+.radio {
+  width: 40rpx;
+  height: 40rpx;
+  margin-left: 12rpx;
+  border-radius: $radius-round;
+  border: 2rpx solid $color-border;
+  background: $color-bg-card;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.radioActive {
+  border-color: $color-primary;
+}
+
+.radioDot {
+  width: 20rpx;
+  height: 20rpx;
+  border-radius: $radius-round;
+  background: $color-primary;
+}
+
+.presetWrap {
+  margin-top: 22rpx;
+  padding-top: 20rpx;
+  border-top: 1rpx solid $color-divider;
+}
+
+.presetTitle {
+  display: block;
+  font-size: 24rpx;
+  color: $color-text-tertiary;
+}
+
+.presetRow {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 12rpx;
+}
+
+.presetChip {
+  height: 64rpx;
+  padding: 0 26rpx;
+  margin: 0 14rpx 14rpx 0;
+  border-radius: $radius-round;
+  border: 2rpx solid $color-border;
+  background: $color-bg-page;
+  display: flex;
+  align-items: center;
+
+  &:active {
+    opacity: 0.8;
+  }
+}
+
+.presetChipActive {
+  border-color: $color-primary;
+  background: $color-primary;
+}
+
+.presetText {
+  font-size: 24rpx;
+  color: $color-text-secondary;
+}
+
+.presetTextActive {
+  color: $color-text-white;
+  font-weight: $font-weight-medium;
+}
+
+.teamHint {
+  display: block;
+  margin-top: 14rpx;
+  font-size: 22rpx;
+  color: $color-primary;
+}
+
+.playerRow {
+  display: flex;
+  align-items: center;
+  margin-top: 18rpx;
+}
+
+.playerIndex {
+  width: 56rpx;
+  height: 56rpx;
+  border-radius: $radius-round;
+  background: $color-primary-bg;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.playerIndexText {
+  font-size: 24rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-primary;
+}
+
+.playerInput {
+  flex: 1;
+  height: 80rpx;
+  margin-left: 16rpx;
+  padding: 0 20rpx;
+  box-sizing: border-box;
+  border-radius: $radius-sm;
+  background: $color-bg-page;
+  font-size: 28rpx;
+  color: $color-text-primary;
+}
+
+.tools {
+  display: flex;
+  margin-top: 22rpx;
+}
+
+.toolBtn {
+  flex: 1;
+  height: 72rpx;
+  border-radius: $radius-round;
+  border: 2rpx solid $color-border;
+  background: $color-bg-card;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:first-child {
+    margin-right: 16rpx;
+  }
+
+  &:active {
+    opacity: 0.8;
+  }
+}
+
+.toolBtnDisabled {
+  opacity: 0.4;
+}
+
+.toolBtnText {
+  font-size: 26rpx;
+  color: $color-text-secondary;
+}
+
+.settings {
+  margin-top: 22rpx;
+  padding-top: 20rpx;
+  border-top: 1rpx solid $color-divider;
+}
+
+.settingRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16rpx;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.settingLabel {
+  font-size: 24rpx;
+  color: $color-text-secondary;
+}
+
+.settingChips {
+  display: flex;
+}
+
+.settingChip {
+  height: 60rpx;
+  padding: 0 22rpx;
+  margin-left: 12rpx;
+  border-radius: $radius-round;
+  border: 2rpx solid $color-border;
+  background: $color-bg-page;
+  display: flex;
+  align-items: center;
+
+  &:active {
+    opacity: 0.8;
+  }
+}
+
+.settingChipActive {
+  border-color: $color-primary;
+  background: $color-primary-bg;
+}
+
+.settingChipText {
+  font-size: 24rpx;
+  color: $color-text-secondary;
+}
+
+.settingChipTextActive {
+  color: $color-primary;
+  font-weight: $font-weight-medium;
+}
+
+.tip {
+  display: block;
+  margin-top: 20rpx;
+  font-size: 22rpx;
+  line-height: $line-height-normal;
+  color: $color-text-tertiary;
+}
+
+.startBtn {
+  height: 96rpx;
+  margin-top: 12rpx;
+  border-radius: $radius-button;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  box-shadow: 0 12rpx 28rpx rgba(47, 107, 255, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:active {
+    opacity: 0.88;
+  }
+}
+
+.startText {
+  font-size: 32rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-white;
+}

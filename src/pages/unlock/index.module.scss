@@ -1,0 +1,110 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 120rpx 48rpx 80rpx;
+  background: linear-gradient(180deg, #eef3ff 0%, $color-bg-page 42%);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+  width: 132rpx;
+  height: 132rpx;
+  border-radius: 38rpx;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  box-shadow: 0 12rpx 28rpx rgba(47, 107, 255, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logoText {
+  font-size: 58rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+}
+
+.title {
+  margin-top: 28rpx;
+  font-size: 40rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-primary;
+}
+
+.subtitle {
+  margin-top: 8rpx;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.card {
+  width: 100%;
+  margin-top: 56rpx;
+  padding: 36rpx 32rpx 28rpx;
+  box-sizing: border-box;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+}
+
+.label {
+  display: block;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text-secondary;
+}
+
+.input {
+  height: 88rpx;
+  margin-top: 12rpx;
+  padding: 0 24rpx;
+  box-sizing: border-box;
+  border-radius: $radius-md;
+  background: $color-bg-page;
+  font-size: $font-size-md;
+  color: $color-text-primary;
+}
+
+.button {
+  height: 88rpx;
+  margin-top: 28rpx;
+  border-radius: $radius-button;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:active {
+    opacity: 0.85;
+  }
+}
+
+.buttonDisabled {
+  opacity: 0.6;
+}
+
+.buttonText {
+  font-size: $font-size-md;
+  font-weight: $font-weight-semibold;
+  color: $color-text-white;
+}
+
+.forgot {
+  display: block;
+  margin-top: 24rpx;
+  text-align: center;
+  font-size: $font-size-xs;
+  color: $color-text-tertiary;
+}
+
+.tip {
+  margin-top: 40rpx;
+  padding: 0 24rpx;
+  text-align: center;
+  font-size: 20rpx;
+  color: $color-text-tertiary;
+  line-height: $line-height-normal;
+}

@@ -1,0 +1,544 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  min-height: 100vh;
+  padding: 24rpx 32rpx calc(210rpx + env(safe-area-inset-bottom));
+  background: $color-bg-page;
+  box-sizing: border-box;
+}
+
+.displayCard {
+  padding: 28rpx;
+  background: linear-gradient(150deg, $color-primary 0%, $color-primary-light 100%);
+  border-radius: 32rpx;
+  box-shadow: 0 12rpx 32rpx rgba(47, 107, 255, 0.24);
+}
+
+.displayTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.displayLabel {
+  font-size: 20rpx;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.displayTag {
+  height: 36rpx;
+  padding: 0 14rpx;
+  border-radius: $radius-round;
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 18rpx;
+  line-height: 36rpx;
+  color: $color-text-white;
+}
+
+.displayScroll {
+  margin-top: 18rpx;
+  max-height: 240rpx;
+}
+
+.expression {
+  font-size: 44rpx;
+  font-weight: $font-weight-semibold;
+  line-height: 1.4;
+  color: $color-text-white;
+  word-break: break-all;
+}
+
+.resultInline {
+  font-size: 60rpx;
+  font-weight: $font-weight-bold;
+  color: #fff3c4;
+}
+
+.hintBox {
+  margin-top: 16rpx;
+  padding: 12rpx 18rpx;
+  border-radius: $radius-md;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.hintText {
+  font-size: 22rpx;
+  line-height: 1.5;
+  color: #fff6d8;
+}
+
+.keypadCard {
+  margin-top: 24rpx;
+  padding: 20rpx;
+  background: $color-bg-card;
+  border-radius: 28rpx;
+  box-shadow: $shadow-card;
+}
+
+.keyRow {
+  display: flex;
+  margin-bottom: 14rpx;
+}
+
+.key {
+  flex: 1;
+  height: 104rpx;
+  margin-right: 14rpx;
+  border-radius: 22rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all $transition-fast;
+
+  &:last-child {
+    margin-right: 0;
+  }
+
+  &:active {
+    transform: scale(0.96);
+    opacity: 0.86;
+  }
+}
+
+.keyNumber {
+  background: $color-bg-page;
+}
+
+.keyOperator {
+  background: $color-primary-bg;
+}
+
+.keyFunction {
+  background: $color-info-bg;
+}
+
+.keyAction {
+  background: $color-muted-bg;
+}
+
+.keyText {
+  font-size: 36rpx;
+  font-weight: $font-weight-medium;
+  color: $color-text-primary;
+}
+
+.keyNumberText {
+  color: $color-text-primary;
+}
+
+.keyOperatorText {
+  color: $color-primary;
+  font-size: 40rpx;
+  font-weight: $font-weight-semibold;
+}
+
+.keyFunctionText {
+  color: $color-info;
+  font-size: 34rpx;
+  font-weight: $font-weight-semibold;
+}
+
+.keyActionText {
+  color: $color-text-secondary;
+  font-size: 32rpx;
+}
+
+.equalsKey {
+  height: 104rpx;
+  margin-top: 4rpx;
+  border-radius: 22rpx;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  box-shadow: 0 10rpx 24rpx rgba(47, 107, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:active {
+    transform: scale(0.98);
+    opacity: 0.9;
+  }
+}
+
+.equalsText {
+  font-size: 44rpx;
+  font-weight: $font-weight-bold;
+  color: $color-text-white;
+  line-height: 1;
+}
+
+.keypadTip {
+  display: block;
+  margin-top: 18rpx;
+  text-align: center;
+  font-size: 20rpx;
+  color: $color-text-tertiary;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 36rpx 4rpx 18rpx;
+}
+
+.sectionTitleRow {
+  display: flex;
+  align-items: baseline;
+}
+
+.sectionTitle {
+  font-size: 32rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.sectionCount {
+  margin-left: 12rpx;
+  font-size: 22rpx;
+  color: $color-text-tertiary;
+}
+
+.sectionAction {
+  height: 64rpx;
+  padding: 0 28rpx;
+  border-radius: $radius-round;
+  background: $color-bg-card;
+  border: 2rpx solid $color-border;
+  display: flex;
+  align-items: center;
+
+  &:active {
+    opacity: 0.8;
+  }
+}
+
+.sectionActionText {
+  font-size: 24rpx;
+  color: $color-text-secondary;
+}
+
+.loading {
+  padding: 60rpx 0;
+  text-align: center;
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.historyCard {
+  background: $color-bg-card;
+  border-radius: 24rpx;
+  box-shadow: $shadow-card;
+  overflow: hidden;
+}
+
+.historyItem {
+  padding: 22rpx 24rpx;
+  border-bottom: 2rpx solid $color-divider;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &:active {
+    background: $color-bg-hover;
+  }
+}
+
+.historyTop {
+  display: flex;
+  align-items: flex-start;
+}
+
+.historyExpression {
+  flex: 1;
+  font-size: 24rpx;
+  line-height: 1.5;
+  color: $color-text-secondary;
+  word-break: break-all;
+}
+
+.historyDelete {
+  width: 64rpx;
+  height: 64rpx;
+  margin-left: 12rpx;
+  border-radius: $radius-round;
+  background: $color-bg-page;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.historyDeleteText {
+  font-size: 32rpx;
+  line-height: 1;
+  color: $color-text-tertiary;
+}
+
+.historyResult {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 36rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  word-break: break-all;
+}
+
+.historyBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10rpx;
+}
+
+.historyTime {
+  font-size: 22rpx;
+  color: $color-text-tertiary;
+}
+
+.historyFill {
+  margin-left: 16rpx;
+  height: 64rpx;
+  padding: 0 30rpx;
+  border-radius: $radius-round;
+  background: $color-primary;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:active {
+    opacity: 0.85;
+  }
+}
+
+.historyFillText {
+  font-size: 26rpx;
+  font-weight: $font-weight-medium;
+  color: $color-text-white;
+}
+
+.emptyCard {
+  padding: 40rpx 0;
+  background: $color-bg-card;
+  border-radius: 24rpx;
+  box-shadow: $shadow-card;
+}
+
+.savePanel {
+  margin-top: 4rpx;
+}
+
+.savePrimaryBtn {
+  height: 96rpx;
+  border-radius: 24rpx;
+  background: linear-gradient(135deg, $color-primary 0%, $color-primary-light 100%);
+  box-shadow: 0 10rpx 24rpx rgba(47, 107, 255, 0.24);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  &:active {
+    opacity: 0.85;
+  }
+}
+
+.savePrimaryText {
+  font-size: 30rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-white;
+}
+
+.savePrimarySub {
+  margin-top: 2rpx;
+  font-size: 20rpx;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.historyNote {
+  display: inline-block;
+  margin-top: 8rpx;
+  padding: 6rpx 14rpx;
+  border-radius: $radius-sm;
+  background: $color-primary-bg;
+}
+
+.historyNoteText {
+  font-size: 22rpx;
+  color: $color-primary;
+  word-break: break-all;
+}
+
+.noteEditor {
+  display: flex;
+  align-items: center;
+  margin-top: 10rpx;
+}
+
+.noteInput {
+  flex: 1;
+  height: 72rpx;
+  padding: 0 20rpx;
+  box-sizing: border-box;
+  border-radius: $radius-sm;
+  background: $color-bg-page;
+  font-size: 24rpx;
+  color: $color-text-primary;
+}
+
+.noteSaveBtn {
+  margin-left: 12rpx;
+  height: 72rpx;
+  padding: 0 30rpx;
+  border-radius: $radius-round;
+  background: $color-primary;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  &:active {
+    opacity: 0.85;
+  }
+}
+
+.noteSaveText {
+  font-size: 26rpx;
+  font-weight: $font-weight-medium;
+  color: $color-text-white;
+}
+
+.historyActions {
+  display: flex;
+  align-items: center;
+}
+
+.historyNoteAction {
+  margin-right: 16rpx;
+  height: 64rpx;
+  padding: 0 24rpx;
+  border-radius: $radius-round;
+  background: $color-primary-bg;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:active {
+    opacity: 0.8;
+  }
+}
+
+.historyNoteActionText {
+  font-size: 24rpx;
+  color: $color-primary;
+}
+
+.historyMemoAction {
+  margin-right: 16rpx;
+  height: 64rpx;
+  padding: 0 22rpx;
+  border-radius: $radius-round;
+  background: $color-success-bg;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:active {
+    opacity: 0.8;
+  }
+}
+
+.historyMemoActionText {
+  font-size: 24rpx;
+  color: $color-success;
+}
+
+.sectionTip {
+  display: block;
+  margin: 0 4rpx 14rpx;
+  font-size: 22rpx;
+  color: $color-text-tertiary;
+}
+
+.dialogMask {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 90;
+  background: rgba(17, 24, 39, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dialogCard {
+  width: 620rpx;
+  padding: 36rpx 32rpx 28rpx;
+  border-radius: 28rpx;
+  background: $color-bg-card;
+  box-sizing: border-box;
+}
+
+.dialogTitle {
+  display: block;
+  font-size: 34rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.dialogDesc {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 22rpx;
+  line-height: 1.6;
+  color: $color-text-tertiary;
+}
+
+.dialogInput {
+  margin-top: 24rpx;
+  height: 88rpx;
+  padding: 0 22rpx;
+  border-radius: 18rpx;
+  background: $color-bg-page;
+  font-size: $font-size-sm;
+  color: $color-text-primary;
+}
+
+.dialogActions {
+  display: flex;
+  margin-top: 28rpx;
+}
+
+.dialogCancel {
+  flex: 1;
+  height: 84rpx;
+  border-radius: 18rpx;
+  background: $color-bg-page;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dialogCancelText {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.dialogConfirm {
+  flex: 1;
+  height: 84rpx;
+  margin-left: 18rpx;
+  border-radius: 18rpx;
+  background: $color-primary;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dialogConfirmText {
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  color: $color-text-white;
+}
